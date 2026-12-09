@@ -1,0 +1,17 @@
+schema: spec-driven-agentes
+
+context: |
+  Escribir los artefactos en espanol, conservando en ingles los encabezados
+  del formato OpenSpec (Requirement, Scenario, ADDED/MODIFIED/REMOVED) y las
+  palabras clave SHALL/MUST.
+  Adapta este bloque a tu proyecto. Ejemplo de convenciones para codigo nuevo:
+  - Agregar un campo nuevo a una respuesta existente es compatible: se menciona
+    en la propuesta, no se marca BREAKING. Es BREAKING quitar, renombrar o
+    cambiar el tipo o el formato de un campo, cambiar un status code, o volver
+    obligatorio un campo del request que era opcional.
+  - Todo error nuevo responde application/problem+json con type, title y detail,
+    a traves del manejo unico de errores. Ningun error nuevo responde 200.
+  - Importes de dinero con el tipo decimal del lenguaje y redondeo definido;
+    nunca punto flotante binario en codigo nuevo.
+  - Los datos personales no se escriben en logs.
+  - Los tests de cada Scenario llevan el nombre exacto del Scenario.
