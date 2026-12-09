@@ -1,0 +1,12 @@
+{
+  "name": "toolkit-agentes-marketplace",
+  "owner": { "name": "Equipo" },
+  "description": "Marketplace del toolkit de subagentes sobre OpenSpec: flujo con carriles y gates, comandos /recorrida, /pedido y /aplicar, y la skill instalar-toolkit para dejar cada repo listo.",
+  "plugins": [
+    {
+      "name": "toolkit-agentes",
+      "source": "./plugins/toolkit-agentes",
+      "description": "Flujo de subagentes sobre OpenSpec (carriles, gates, proteccion de escritura). Comandos /recorrida, /pedido, /aplicar + skill instalar-toolkit para los archivos de cada repo."
+    }
+  ]
+}

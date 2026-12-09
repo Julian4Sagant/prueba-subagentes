@@ -1,0 +1,8 @@
+{
+  "name": "toolkit-agentes",
+  "version": "1.0.0",
+  "description": "Flujo de subagentes sobre OpenSpec: explorador, spec-writer, arquitecto, planner, test-author, implementador, reviewer, security-reviewer, arqueologo-legacy y archivista, con carriles y gates. Trae los comandos /recorrida, /pedido y /aplicar. Los agentes, el hook de proteccion de escritura y los archivos de proyecto se instalan por repo con la skill instalar-toolkit.",
+  "author": { "name": "Equipo" },
+  "license": "MIT",
+  "keywords": ["openspec", "subagentes", "spec-driven", "orquestador"]
+}
